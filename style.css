@@ -1,0 +1,96 @@
+/* General Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+h1 {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: #1d2731;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Page Content */
+p {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+h2 {
+    color: #0b3c5d;
+    padding: 10px 20px;
+}
+
+ul {
+    padding: 0 40px 20px 40px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Sections */
+section {
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #1d2731;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+/* Contact Page */
+form {
+    padding: 20px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #163f5f;
+}
